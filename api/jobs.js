@@ -50,7 +50,7 @@ export default async function handler(req, res) {
 
     // Column layout (row index 1 = header row):
     // A=STATUS  B=DESIGNER  C=PM  D=CREW  E=JOB  F=%LEFT  G=BID  H=ACTUAL  I=BALANCE
-    const STATUSES = ["Build", "Scheduled"];
+    const STATUSES = ["Pre-Plan", "Build", "Scheduled"];
     let currentSection = null;
     const jobs = [];
     for (let i = 2; i < vals.length; i++) {
